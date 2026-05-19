@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E Services – Digital Referral & Cashback Services</title>
+    <meta
+      name="description"
+      content="E Services helps users discover and register for cashback and referral programs from top brands. Simple, fast, and rewarding."
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        --blue: #1a73e8;
+        --dark: #1c1c2e;
+        --text: #333;
+        --muted: #666;
+        --bg: #f7f8fc;
+        --card: #fff;
+        --radius: 12px;
+      }
+      body {
+        font-family: "Segoe UI", sans-serif;
+        color: var(--text);
+        background: var(--bg);
+        line-height: 1.6;
+      }
+      a {
+        color: var(--blue);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* NAV */
+      nav {
+        background: var(--dark);
+        padding: 16px 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      nav .logo {
+        color: #fff;
+        font-size: 1.3rem;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+      }
+      nav .logo span {
+        color: #4fc3f7;
+      }
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 24px;
+      }
+      nav ul li a {
+        color: #ccc;
+        font-size: 0.9rem;
+        transition: color 0.2s;
+      }
+      nav ul li a:hover {
+        color: #fff;
+        text-decoration: none;
+      }
+
+      /* HERO */
+      .hero {
+        background: linear-gradient(135deg, #1c1c2e 0%, #1a3a5c 100%);
+        color: #fff;
+        text-align: center;
+        padding: 80px 24px;
+      }
+      .hero h1 {
+        font-size: 2.4rem;
+        font-weight: 800;
+        margin-bottom: 16px;
+        line-height: 1.2;
+      }
+      .hero h1 span {
+        color: #4fc3f7;
+      }
+      .hero p {
+        font-size: 1.1rem;
+        color: #b0c4d8;
+        max-width: 580px;
+        margin: 0 auto 32px;
+      }
+      .hero .badge {
+        display: inline-block;
+        background: rgba(79, 195, 247, 0.15);
+        border: 1px solid #4fc3f7;
+        color: #4fc3f7;
+        padding: 6px 18px;
+        border-radius: 50px;
+        font-size: 0.85rem;
+        margin-bottom: 20px;
+      }
+
+      /* HOW IT WORKS */
+      .section {
+        padding: 64px 24px;
+        max-width: 960px;
+        margin: 0 auto;
+      }
+      .section h2 {
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 12px;
+      }
+      .section .sub {
+        text-align: center;
+        color: var(--muted);
+        margin-bottom: 40px;
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 24px;
+      }
+      .step {
+        background: var(--card);
+        border-radius: var(--radius);
+        padding: 28px 20px;
+        text-align: center;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      }
+      .step .icon {
+        font-size: 2.2rem;
+        margin-bottom: 12px;
+      }
+      .step h3 {
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+      .step p {
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+
+      /* FEATURES */
+      .features-bg {
+        background: #fff;
+        padding: 64px 24px;
+      }
+      .features {
+        max-width: 960px;
+        margin: 0 auto;
+      }
+      .features h2 {
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 12px;
+      }
+      .features .sub {
+        text-align: center;
+        color: var(--muted);
+        margin-bottom: 40px;
+      }
+      .feat-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+      }
+      .feat {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+      }
+      .feat .dot {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: #e8f0fe;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        flex-shrink: 0;
+      }
+      .feat h4 {
+        font-size: 0.95rem;
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+      .feat p {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      /* PRICING */
+      .pricing-section {
+        padding: 64px 24px;
+        max-width: 760px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .pricing-section h2 {
+        font-size: 1.8rem;
+        margin-bottom: 12px;
+      }
+      .pricing-section .sub {
+        color: var(--muted);
+        margin-bottom: 36px;
+      }
+      .price-card {
+        background: var(--card);
+        border-radius: var(--radius);
+        padding: 36px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        border: 2px solid var(--blue);
+      }
+      .price-card .price {
+        font-size: 3rem;
+        font-weight: 800;
+        color: var(--blue);
+      }
+      .price-card .price span {
+        font-size: 1rem;
+        font-weight: 400;
+        color: var(--muted);
+      }
+      .price-card ul {
+        list-style: none;
+        margin: 24px 0;
+        text-align: left;
+      }
+      .price-card ul li {
+        padding: 8px 0;
+        font-size: 0.92rem;
+        border-bottom: 1px solid #f0f0f0;
+      }
+      .price-card ul li::before {
+        content: "✓ ";
+        color: var(--blue);
+        font-weight: 700;
+      }
+
+      /* CONTACT */
+      .contact-bg {
+        background: var(--dark);
+        color: #fff;
+        padding: 56px 24px;
+        text-align: center;
+      }
+      .contact-bg h2 {
+        font-size: 1.6rem;
+        margin-bottom: 12px;
+      }
+      .contact-bg p {
+        color: #b0c4d8;
+        margin-bottom: 20px;
+      }
+      .contact-bg a {
+        color: #4fc3f7;
+      }
+      .contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        margin-top: 24px;
+      }
+      .contact-info div {
+        font-size: 0.9rem;
+        color: #ccc;
+      }
+      .contact-info div strong {
+        color: #fff;
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      /* FOOTER */
+      footer {
+        background: #111;
+        color: #888;
+        text-align: center;
+        padding: 20px;
+        font-size: 0.82rem;
+      }
+      footer a {
+        color: #aaa;
+        margin: 0 8px;
+      }
+
+      @media (max-width: 600px) {
+        .hero h1 {
+          font-size: 1.7rem;
+        }
+        nav ul {
+          gap: 12px;
+        }
+        .contact-info {
+          gap: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">Ref<span>Earn</span> India</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="refund-policy.html">Refunds</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="badge">Trusted Digital Referral Platform</div>
+      <h1>Earn Cashback on Every<br /><span>Brand Referral</span> You Make</h1>
+      <p>
+        E Services helps individuals discover, register for, and track
+        cashback referral programs from top brands — all in one place.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>How It Works</h2>
+      <p class="sub">Simple 3-step process to start earning with referrals</p>
+      <div class="steps">
+        <div class="step">
+          <div class="icon">👛</div>
+          <h3>1. Add Wallet Balance</h3>
+          <p>
+            Top up your digital wallet using Paytm. Your first referral is
+            completely free — no balance required.
+          </p>
+        </div>
+        <div class="step">
+          <div class="icon">📋</div>
+          <h3>2. Choose a Brand</h3>
+          <p>
+            Browse partner brand referral programs. Each registration is ₹25,
+            deducted only after your slot is confirmed.
+          </p>
+        </div>
+        <div class="step">
+          <div class="icon">✅</div>
+          <h3>3. Get Verified &amp; Earn</h3>
+          <p>
+            Complete email verification from the brand. Your referral is
+            confirmed and you receive your cashback reward.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="features-bg">
+      <div class="features">
+        <h2>Why Choose E Services</h2>
+        <p class="sub">
+          Built for people who want to earn from referrals without hassle
+        </p>
+        <div class="feat-grid">
+          <div class="feat">
+            <div class="dot">🔒</div>
+            <div>
+              <h4>Secure Wallet</h4>
+              <p>
+                Funds are held securely. A charge is placed on hold only during
+                an active referral — never deducted upfront.
+              </p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="dot">↩️</div>
+            <div>
+              <h4>Automatic Refunds</h4>
+              <p>
+                If a referral verification expires or fails, your ₹25 is
+                automatically refunded to your wallet. No questions asked.
+              </p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="dot">🎁</div>
+            <div>
+              <h4>First Referral Free</h4>
+              <p>
+                Every new user gets their first brand referral registration at
+                zero cost. Try before you top up.
+              </p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="dot">📊</div>
+            <div>
+              <h4>Full Transparency</h4>
+              <p>
+                Track every transaction — holds, completions, and refunds — in
+                real time through your personal wallet dashboard.
+              </p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="dot">⚡</div>
+            <div>
+              <h4>Fast Processing</h4>
+              <p>
+                Referral slots are processed rapidly. Email verification status
+                is tracked and updated automatically.
+              </p>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="dot">🤝</div>
+            <div>
+              <h4>Trusted Partners</h4>
+              <p>
+                We work exclusively with established brands offering legitimate
+                referral and cashback programs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="pricing-section">
+      <h2>Simple, Transparent Pricing</h2>
+      <p class="sub">Pay only when a referral is successfully registered</p>
+      <div class="price-card">
+        <div class="price">₹25 <span>/ referral</span></div>
+        <ul>
+          <li>First referral is completely free for every user</li>
+          <li>₹25 held during registration, not charged in advance</li>
+          <li>Full refund if verification expires or fails</li>
+          <li>Top up your wallet in any amount via Paytm</li>
+          <li>No subscription or hidden fees</li>
+          <li>Unused wallet balance is refundable on request</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="contact-bg">
+      <h2>Get in Touch</h2>
+      <p>
+        Questions about your wallet, a referral, or our services? We're here to
+        help.
+      </p>
+      <div class="contact-info">
+        <div>
+          <strong>Email</strong
+          ><a href="mailto:support.eservices@gmail.com">support.eservices@gmail.com</a>
+        </div>
+        <div><strong>Response Time</strong>Within 24–48 hours</div>
+        <div><strong>Operating Hours</strong>Mon–Sat, 10 AM – 7 PM IST</div>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        &copy; 2025 E Services. All rights reserved. &nbsp;|&nbsp;
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </p>
+    </footer>
+  </body>
+</html>
